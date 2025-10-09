@@ -1,6 +1,6 @@
 ### Overview
 
-The `nuts-skos-enriched-with-geometry.ttl` file is a semantic representation of European territorial areas down to the NUTS2 level for integration into the AMBROSIA platform.
+The `nuts-skos-enriched-with-geometry.ttl` file is a semantic representation of European territorial areas down to the NUTS3 level for integration into the AMBROSIA platform.
 
 ---
 
