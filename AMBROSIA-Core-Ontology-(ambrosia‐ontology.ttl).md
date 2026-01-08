@@ -197,4 +197,4 @@ The ontology is designed to interoperate with common standards used in the AMBRO
 - **GeoSPARQL** for spatial features
 - **QUDT** for quantity values, units, and quantity kinds
 - **NUTS** URIs for administrative regions
-- Domain vocabularies referenced via prefixes (e.g., plant/pathogen vocabularies, NCBI Taxonomy, AGROVOC), to keep domain identifiers stable and reusable
+- Domain vocabularies referenced via prefixes (e.g., plant/pathogen vocabularies, NCBI Taxonomy, FoodEx2), to keep domain identifiers stable and reusable
